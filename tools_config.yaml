@@ -1,0 +1,9 @@
+# Portugal Jewels deployment (branch `deploy`, Railway service google-ads-mcp).
+# READ-ONLY: the asset and label tools (the server's only writes) are off.
+# The server reads this file from its working directory (/app) at start.
+namespaces:
+  customers: true
+  search: true
+  metadata: true
+  labels: false
+  assets: false
